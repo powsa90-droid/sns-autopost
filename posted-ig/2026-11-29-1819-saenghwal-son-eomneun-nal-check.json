@@ -16,7 +16,9 @@
         "사실 숫자 두 개만",
         "*알면* 되는데…"
       ],
-      "tag": "#손없는날_찾는법"
+      "tag": "#손없는날_찾는법",
+      "style": "stack",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -102,5 +104,14 @@
       "sub": "음력 확인하는 화면까지 있어요"
     }
   ],
-  "caption": "손없는날, 아직도 앱 뒤져서 찾으세요?\n음력 날짜 끝자리가 9나 0인 날이면 손없는날이에요.\n근데 음력 작은달은 30일이 없어서 하루만 있는 달도 있어요. 2027년 3월 7일이 그래요.\n다가오는 손없는날: 12월 7·8·17·18·27·28일, 1월 6·7·16·17·26·27일, 2월 5·6·15·16·25·26일, 3월 7·16·17·26·27일.\n주말인 날은 예약이 빨리 차니 서둘러요.\n저장해두고 이사 날짜 잡을 때 꺼내봐요.\n음력 확인법은 프로필 링크에서 👆\n#손없는날 #이사날짜 #이사꿀팁 #포장이사 #음력 #생활정보 #이사"
+  "caption": "손없는날, 아직도 앱 뒤져서 찾으세요?\n음력 날짜 끝자리가 9나 0인 날이면 손없는날이에요.\n근데 음력 작은달은 30일이 없어서 하루만 있는 달도 있어요. 2027년 3월 7일이 그래요.\n다가오는 손없는날: 12월 7·8·17·18·27·28일, 1월 6·7·16·17·26·27일, 2월 5·6·15·16·25·26일, 3월 7·16·17·26·27일.\n주말인 날은 예약이 빨리 차니 서둘러요.\n저장해두고 이사 날짜 잡을 때 꺼내봐요.\n음력 확인법은 프로필 링크에서 👆\n#손없는날 #이사날짜 #이사꿀팁 #포장이사 #음력 #생활정보 #이사",
+  "posted_id": "18180207232453930",
+  "posted_at": "2026-11-29T11:12:22.813451+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/2c48f1ac9d32d53f1033353284aec003bd573c2b/cards/son-eomneun-nal-check/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/2c48f1ac9d32d53f1033353284aec003bd573c2b/cards/son-eomneun-nal-check/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/2c48f1ac9d32d53f1033353284aec003bd573c2b/cards/son-eomneun-nal-check/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/2c48f1ac9d32d53f1033353284aec003bd573c2b/cards/son-eomneun-nal-check/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/2c48f1ac9d32d53f1033353284aec003bd573c2b/cards/son-eomneun-nal-check/5.jpg"
+  ]
 }
