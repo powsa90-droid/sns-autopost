@@ -16,7 +16,9 @@
         "내 차가 어느 쪽인지",
         "*모르면* 큰일…"
       ],
-      "tag": "#자동차_주소지_변경"
+      "tag": "#자동차_주소지_변경",
+      "style": "sticker",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -103,5 +105,14 @@
       "sub": "조문 화면이랑 서류까지 다 있어요"
     }
   ],
-  "caption": "이사하고 자동차 주소, 그냥 두셨나요? 🚗\n주민등록 주소가 차 사용본거지인 개인 차는 전입신고만 하면 변경등록 신청한 걸로 봐요.\n근데 법인차나 사업장으로 등록된 차는 달라요.\n사용본거지 바꾼 날부터 30일 안에 직접 변경등록해야 하고, 넘기면 과태료 대상이에요.\n직접 할 땐 방문 신청, 수수료 1,300원, 처리는 즉시(근무시간 내 3시간).\n등록증 사용본거지 칸부터 확인해 보세요.\n저장해두고 이사할 때 꺼내봐요.\n조문 화면이랑 서류 정리는 프로필 링크에서 👆\n#자동차주소변경 #전입신고 #자동차등록 #이사꿀팁 #이사준비 #생활꿀팁 #자동차"
+  "caption": "이사하고 자동차 주소, 그냥 두셨나요? 🚗\n주민등록 주소가 차 사용본거지인 개인 차는 전입신고만 하면 변경등록 신청한 걸로 봐요.\n근데 법인차나 사업장으로 등록된 차는 달라요.\n사용본거지 바꾼 날부터 30일 안에 직접 변경등록해야 하고, 넘기면 과태료 대상이에요.\n직접 할 땐 방문 신청, 수수료 1,300원, 처리는 즉시(근무시간 내 3시간).\n등록증 사용본거지 칸부터 확인해 보세요.\n저장해두고 이사할 때 꺼내봐요.\n조문 화면이랑 서류 정리는 프로필 링크에서 👆\n#자동차주소변경 #전입신고 #자동차등록 #이사꿀팁 #이사준비 #생활꿀팁 #자동차",
+  "posted_id": "18036683384903968",
+  "posted_at": "2026-11-29T11:08:35.141607+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f0b73b07952432d4d826f471bea45ab6c4f83bdd/cards/car-address-change-after-move/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f0b73b07952432d4d826f471bea45ab6c4f83bdd/cards/car-address-change-after-move/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f0b73b07952432d4d826f471bea45ab6c4f83bdd/cards/car-address-change-after-move/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f0b73b07952432d4d826f471bea45ab6c4f83bdd/cards/car-address-change-after-move/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f0b73b07952432d4d826f471bea45ab6c4f83bdd/cards/car-address-change-after-move/5.jpg"
+  ]
 }
