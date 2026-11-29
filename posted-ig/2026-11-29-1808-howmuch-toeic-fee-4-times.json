@@ -16,7 +16,9 @@
         "그거 정기접수보다",
         "*10% 비싼* 거 알아?"
       ],
-      "tag": "#토익_응시료_아끼기"
+      "tag": "#토익_응시료_아끼기",
+      "style": "sticker",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -115,5 +117,14 @@
       "sub": "응시 횟수별 총액과 지원금 받은 실부담까지"
     }
   ],
-  "caption": "아직도 토익 특별추가접수로 넣어? 📝\n특별추가는 정기접수 52,500원보다 10% 비싼 57,750원.\n1년에 4번 보면 정기접수 21만 원, 특별추가면 23만 1천 원이야.\n정기접수 마감 지나서 취소하면 60%, 일주일 더 지나면 50%만 돌려줌.\n대신 강남구처럼 최대 20만 원 주는 구청 지원 받으면 3번 응시분은 전액 돌려받을 수 있어.\n일정이 흔들리면 정기접수 마감 직전 일주일 안에 넣는 게 취소할 때 손해가 적어.\n패키지로 토익스피킹까지 묶으면 136,500원이 122,800원.\n\n접수 전에 저장해두고 일정부터 맞춰봐\n취소 시점별 환불표는 프로필 링크에서 👆\n\n#토익 #토익응시료 #취준 #취업준비 #청년지원금 #어학시험 #대학생꿀팁 #생활꿀팁"
+  "caption": "아직도 토익 특별추가접수로 넣어? 📝\n특별추가는 정기접수 52,500원보다 10% 비싼 57,750원.\n1년에 4번 보면 정기접수 21만 원, 특별추가면 23만 1천 원이야.\n정기접수 마감 지나서 취소하면 60%, 일주일 더 지나면 50%만 돌려줌.\n대신 강남구처럼 최대 20만 원 주는 구청 지원 받으면 3번 응시분은 전액 돌려받을 수 있어.\n일정이 흔들리면 정기접수 마감 직전 일주일 안에 넣는 게 취소할 때 손해가 적어.\n패키지로 토익스피킹까지 묶으면 136,500원이 122,800원.\n\n접수 전에 저장해두고 일정부터 맞춰봐\n취소 시점별 환불표는 프로필 링크에서 👆\n\n#토익 #토익응시료 #취준 #취업준비 #청년지원금 #어학시험 #대학생꿀팁 #생활꿀팁",
+  "posted_id": "18104425865421247",
+  "posted_at": "2026-11-29T10:17:05.482933+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1961f630629ebe414aed1d302f0d14742f3e03c/cards/toeic-fee-4-times/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1961f630629ebe414aed1d302f0d14742f3e03c/cards/toeic-fee-4-times/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1961f630629ebe414aed1d302f0d14742f3e03c/cards/toeic-fee-4-times/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1961f630629ebe414aed1d302f0d14742f3e03c/cards/toeic-fee-4-times/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1961f630629ebe414aed1d302f0d14742f3e03c/cards/toeic-fee-4-times/5.jpg"
+  ]
 }
