@@ -16,7 +16,9 @@
         "어디 맡기냐에 따라",
         "*가격이 확* 달라…"
       ],
-      "tag": "#에어컨청소_가격비교"
+      "tag": "#에어컨청소_가격비교",
+      "style": "night",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -114,5 +116,14 @@
       "sub": "벽걸이·스탠드·2in1 가격 한눈에 비교"
     }
   ],
-  "caption": "에어컨 청소, 어디 맡겨도 비슷한 줄 알았지? ❄️\n벽걸이 하나가 플랫폼은 58,410원, 삼성·LG 공식은 12만~13만 원대야.\n2in1에 벽걸이 2대 있는 집이면 공식은 55만 원 넘고 업체는 27만~28만 원쯤.\n층고 높거나 실외기·냉매까지 하면 추가 요금이 또 붙어.\n대신 공식은 LG처럼 세척 뒤 1년 무상 A/S가 붙는 곳도 있으니 같이 따져봐.\nLG는 올해 3~4월, 9~10월에 세척 할인 행사를 열었으니 시기도 같이 봐.\n2in1 공식 요금은 삼성 313,000원, LG 301,000원.\n\n예약 전에 저장해두고 비교해봐\n5곳 가격표는 프로필 링크에서 👆\n\n#에어컨청소 #에어컨청소비용 #에어컨세척 #살림꿀팁 #집관리 #생활꿀팁 #생활비"
+  "caption": "에어컨 청소, 어디 맡겨도 비슷한 줄 알았지? ❄️\n벽걸이 하나가 플랫폼은 58,410원, 삼성·LG 공식은 12만~13만 원대야.\n2in1에 벽걸이 2대 있는 집이면 공식은 55만 원 넘고 업체는 27만~28만 원쯤.\n층고 높거나 실외기·냉매까지 하면 추가 요금이 또 붙어.\n대신 공식은 LG처럼 세척 뒤 1년 무상 A/S가 붙는 곳도 있으니 같이 따져봐.\nLG는 올해 3~4월, 9~10월에 세척 할인 행사를 열었으니 시기도 같이 봐.\n2in1 공식 요금은 삼성 313,000원, LG 301,000원.\n\n예약 전에 저장해두고 비교해봐\n5곳 가격표는 프로필 링크에서 👆\n\n#에어컨청소 #에어컨청소비용 #에어컨세척 #살림꿀팁 #집관리 #생활꿀팁 #생활비",
+  "posted_id": "18361132468168153",
+  "posted_at": "2026-11-29T11:02:28.459389+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/4e74d017be940307782b2f19ec17b8ec85a64e9b/cards/aircon-cleaning-cost/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/4e74d017be940307782b2f19ec17b8ec85a64e9b/cards/aircon-cleaning-cost/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/4e74d017be940307782b2f19ec17b8ec85a64e9b/cards/aircon-cleaning-cost/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/4e74d017be940307782b2f19ec17b8ec85a64e9b/cards/aircon-cleaning-cost/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/4e74d017be940307782b2f19ec17b8ec85a64e9b/cards/aircon-cleaning-cost/5.jpg"
+  ]
 }
