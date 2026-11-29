@@ -123,7 +123,35 @@ def publish(item, urls, token):
         {"media_type": "CAROUSEL", "children": ",".join(children), "caption": item.get("caption", "")}, token,
     )["id"]
     wait_ready(base, carousel, token, "캐러셀")
-    return request("POST", f"{base}/{uid}/media_publish", {"creation_id": carousel}, token)["id"]
+    try:
+        return request("POST", f"{base}/{uid}/media_publish", {"creation_id": carousel}, token)["id"]
+    except RuntimeError as e:
+        # media_publish가 403(코드 4 / 2207051 등)을 돌려줘도 실제로는 게시된 경우가 있다.
+        # 그대로 실패로 두면 다음 실행에서 같은 글이 또 올라가므로, 최근 게시물에서 같은 본문을 찾아 본다.
+        print(f"media_publish 오류: {e}")
+        for _ in range(6):
+            time.sleep(10)
+            found = find_existing(base, uid, token, item.get("caption", ""))
+            if found:
+                print(f"오류가 났지만 게시는 됐습니다 → {found}")
+                return found
+        raise
+
+
+def find_existing(base, uid, token, caption):
+    """최근 게시물 중 본문이 같은 글의 id를 돌려준다(없으면 None)."""
+    want = (caption or "").strip()
+    if not want:
+        return None
+    try:
+        data = request("GET", f"{base}/{uid}/media", {"fields": "id,caption,timestamp", "limit": "15"}, token)
+    except RuntimeError as e:
+        print(f"최근 게시물 확인 실패: {e}")
+        return None
+    for m in data.get("data", []):
+        if (m.get("caption") or "").strip() == want:
+            return m["id"]
+    return None
 
 
 def due_items(now, render_only):
@@ -159,8 +187,14 @@ def main():
         print("카드:", *urls, sep="\n  ")
         if render_only:
             continue
-        wait_public(urls)
-        media_id = publish(item, urls, token)
+        base = api_base(token)
+        existing = find_existing(base, user_id(base, token), token, item.get("caption", ""))
+        if existing:
+            print(f"이미 같은 본문의 게시물이 있어 다시 올리지 않습니다 → {existing}")
+            media_id = existing
+        else:
+            wait_public(urls)
+            media_id = publish(item, urls, token)
         item["posted_id"] = media_id
         item["posted_at"] = datetime.now(timezone.utc).isoformat()
         item["image_urls"] = urls
