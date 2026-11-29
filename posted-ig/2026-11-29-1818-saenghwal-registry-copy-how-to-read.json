@@ -16,7 +16,9 @@
         "여기 놓치면",
         "*보증금*이 위험…"
       ],
-      "tag": "#등기부등본_보는법"
+      "tag": "#등기부등본_보는법",
+      "style": "night",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -106,5 +108,14 @@
       "sub": "표제부·갑구·을구 볼 곳만 골라놨어요"
     }
   ],
-  "caption": "전세 계약 전에 등기부등본, 어디 봐야 하는지 아세요?\n갑구에 압류·가압류가 있는 집에 들어가면 경매 때 우선변제를 못 받아요.\n을구에 근저당이 먼저 잡혀 있으면 내 보증금은 그다음 순서고요.\n표제부에선 주소·동호수가 맞는지부터 보세요.\n계약 당일엔 한 번 더 열람하는 것도 잊지 말고요.\n인터넷 열람 수수료는 2026년 11월 23일부터 1,100원이에요.\n계약 전에 저장해두고 하나씩 확인해요.\n볼 곳 정리는 프로필 링크에서 👆\n#등기부등본 #전세계약 #전세사기예방 #월세계약 #자취 #생활꿀팁 #부동산공부"
+  "caption": "전세 계약 전에 등기부등본, 어디 봐야 하는지 아세요?\n갑구에 압류·가압류가 있는 집에 들어가면 경매 때 우선변제를 못 받아요.\n을구에 근저당이 먼저 잡혀 있으면 내 보증금은 그다음 순서고요.\n표제부에선 주소·동호수가 맞는지부터 보세요.\n계약 당일엔 한 번 더 열람하는 것도 잊지 말고요.\n인터넷 열람 수수료는 2026년 11월 23일부터 1,100원이에요.\n계약 전에 저장해두고 하나씩 확인해요.\n볼 곳 정리는 프로필 링크에서 👆\n#등기부등본 #전세계약 #전세사기예방 #월세계약 #자취 #생활꿀팁 #부동산공부",
+  "posted_id": "18106297100377288",
+  "posted_at": "2026-11-29T11:10:55.465272+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a5b171a2e8a9941490d0e8cd4e422f8018a310e6/cards/registry-copy-how-to-read/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a5b171a2e8a9941490d0e8cd4e422f8018a310e6/cards/registry-copy-how-to-read/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a5b171a2e8a9941490d0e8cd4e422f8018a310e6/cards/registry-copy-how-to-read/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a5b171a2e8a9941490d0e8cd4e422f8018a310e6/cards/registry-copy-how-to-read/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a5b171a2e8a9941490d0e8cd4e422f8018a310e6/cards/registry-copy-how-to-read/5.jpg"
+  ]
 }
