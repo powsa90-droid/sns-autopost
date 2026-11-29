@@ -16,7 +16,9 @@
         "미리 말해도",
         "*더 달라는* 경우가…"
       ],
-      "tag": "#입주청소_추가요금"
+      "tag": "#입주청소_추가요금",
+      "style": "note",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -106,5 +108,14 @@
       "sub": "공기질 권고기준 표까지 있어요"
     }
   ],
-  "caption": "입주청소 부르고 당일에 추가금 내라고 하면요?\n한국소비자원 자료를 보니 청소서비스 피해구제 중 추가 비용 요구가 20.5%(244건)였어요.\n분진이 많다고 미리 알렸는데도 당일 30만 원을 더 요구받고, 거절하니 철수에 계약금도 안 돌려준 사례도 있었고요.\n방문 견적 받고, 추가요금 사유·금액은 미리 받아두고, 잔금 전에 현장 확인하고, 전후 사진 남기기.\n신축이면 입주 3일 전부터 60일간 게시판에 붙는 실내공기질 측정결과도 확인해요.\n청소 예약 전에 저장해둬요.\n확인 순서는 프로필 링크에서 👆\n#입주청소 #이사청소 #새집증후군 #신축아파트 #입주준비 #이사꿀팁 #소비자팁"
+  "caption": "입주청소 부르고 당일에 추가금 내라고 하면요?\n한국소비자원 자료를 보니 청소서비스 피해구제 중 추가 비용 요구가 20.5%(244건)였어요.\n분진이 많다고 미리 알렸는데도 당일 30만 원을 더 요구받고, 거절하니 철수에 계약금도 안 돌려준 사례도 있었고요.\n방문 견적 받고, 추가요금 사유·금액은 미리 받아두고, 잔금 전에 현장 확인하고, 전후 사진 남기기.\n신축이면 입주 3일 전부터 60일간 게시판에 붙는 실내공기질 측정결과도 확인해요.\n청소 예약 전에 저장해둬요.\n확인 순서는 프로필 링크에서 👆\n#입주청소 #이사청소 #새집증후군 #신축아파트 #입주준비 #이사꿀팁 #소비자팁",
+  "posted_id": "18156218731556968",
+  "posted_at": "2026-11-29T11:14:04.774433+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/e3ad1ac62994aee868b520d8777ecc7e56080e51/cards/move-in-cleaning-checklist/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/e3ad1ac62994aee868b520d8777ecc7e56080e51/cards/move-in-cleaning-checklist/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/e3ad1ac62994aee868b520d8777ecc7e56080e51/cards/move-in-cleaning-checklist/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/e3ad1ac62994aee868b520d8777ecc7e56080e51/cards/move-in-cleaning-checklist/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/e3ad1ac62994aee868b520d8777ecc7e56080e51/cards/move-in-cleaning-checklist/5.jpg"
+  ]
 }
