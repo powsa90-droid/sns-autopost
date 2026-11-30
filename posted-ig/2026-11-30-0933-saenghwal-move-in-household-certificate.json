@@ -16,7 +16,9 @@
         "인터넷으론",
         "*안 나와*…"
       ],
-      "tag": "#전입세대확인서_발급"
+      "tag": "#전입세대확인서_발급",
+      "style": "night",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -112,5 +114,14 @@
       "sub": "누가 뗄 수 있는지, 어디를 볼지도 있어요"
     }
   ],
-  "caption": "전입세대 열람 내역서, 정부24에서 발급 버튼 찾다가 포기한 적 있어?\n\n정식 이름은 전입세대확인서고, 정부24 민원안내에 적힌 신청방법은 '방문' 하나뿐이야.\n게다가 아무나 못 떼. 소유자, 임차인, 매매·임대차 계약자 본인이나 위임받은 사람만 신청할 수 있어서, 계약 전이면 집주인한테 부탁하거나 위임장을 받아야 해.\n\n준비물은 신분증, 그리고 확정일자 받기 전이면 임대차계약서.\n수수료는 열람 300원, 교부 400원. 가까운 주민센터에서 바로 나와.\n\n계약하러 가기 전에 보게 저장해둬!\n대리인 서류랑 보는 법은 프로필 링크에서 👆\n\n#전입세대열람내역서 #전입세대확인서 #전입세대열람원 #전세계약 #전세사기예방 #주민센터 #이사꿀팁 #자취 #생활노트"
+  "caption": "전입세대 열람 내역서, 정부24에서 발급 버튼 찾다가 포기한 적 있어?\n\n정식 이름은 전입세대확인서고, 정부24 민원안내에 적힌 신청방법은 '방문' 하나뿐이야.\n게다가 아무나 못 떼. 소유자, 임차인, 매매·임대차 계약자 본인이나 위임받은 사람만 신청할 수 있어서, 계약 전이면 집주인한테 부탁하거나 위임장을 받아야 해.\n\n준비물은 신분증, 그리고 확정일자 받기 전이면 임대차계약서.\n수수료는 열람 300원, 교부 400원. 가까운 주민센터에서 바로 나와.\n\n계약하러 가기 전에 보게 저장해둬!\n대리인 서류랑 보는 법은 프로필 링크에서 👆\n\n#전입세대열람내역서 #전입세대확인서 #전입세대열람원 #전세계약 #전세사기예방 #주민센터 #이사꿀팁 #자취 #생활노트",
+  "posted_id": "17968169850232192",
+  "posted_at": "2026-11-30T03:03:00.089507+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/00439a209378acc75d934d314b2bfbf6d54247c1/cards/move-in-household-certificate/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/00439a209378acc75d934d314b2bfbf6d54247c1/cards/move-in-household-certificate/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/00439a209378acc75d934d314b2bfbf6d54247c1/cards/move-in-household-certificate/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/00439a209378acc75d934d314b2bfbf6d54247c1/cards/move-in-household-certificate/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/00439a209378acc75d934d314b2bfbf6d54247c1/cards/move-in-household-certificate/5.jpg"
+  ]
 }
