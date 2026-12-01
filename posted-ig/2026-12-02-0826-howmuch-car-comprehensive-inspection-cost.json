@@ -1,0 +1,130 @@
+{
+  "publish_at": "2026-12-02T08:26:00+09:00",
+  "site": "howmuch",
+  "slug": "car-comprehensive-inspection-cost",
+  "link": "https://howmuchnote.com/car-comprehensive-inspection-cost/",
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "차 있는 친구한테 보내주기!",
+      "lines": [
+        "자동차 검사",
+        "*2만 원대*인 줄",
+        "알았어?"
+      ],
+      "bubble": [
+        "종합검사로 바뀌면",
+        "금액이 *확* 달라져…"
+      ],
+      "tag": "#자동차_종합검사_비용",
+      "style": "night",
+      "mood": "sweat"
+    },
+    {
+      "type": "point",
+      "kicker": "검사 종류가 바뀌면",
+      "title": [
+        "종합검사는",
+        "*31,000원* 더"
+      ],
+      "rows": [
+        [
+          "정기검사",
+          "23,000원",
+          "일반 승용차, 공단 검사소"
+        ],
+        [
+          "종합검사",
+          "54,000원",
+          "부하검사, 부가세 포함"
+        ],
+        [
+          "경형 종합검사",
+          "48,000원"
+        ]
+      ],
+      "bubble": [
+        "같은 차인데",
+        "*두 배 넘게* 나와…"
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "기간 넘기면",
+      "title": [
+        "과태료가",
+        "*4만 원*부터"
+      ],
+      "rows": [
+        [
+          "30일 이내 지연",
+          "4만 원"
+        ],
+        [
+          "31일째부터",
+          "3일마다 2만 원"
+        ],
+        [
+          "115일 이상",
+          "60만 원",
+          "최고 금액"
+        ]
+      ],
+      "bubble": [
+        "검사비보다",
+        "*과태료*가 더 클 수도…"
+      ]
+    },
+    {
+      "type": "sum",
+      "kicker": "이것만 기억해",
+      "title": [
+        "감면받으면",
+        "*실제 내는 돈*"
+      ],
+      "rows": [
+        [
+          "3자녀·경증 장애인",
+          "37,800원"
+        ],
+        [
+          "중증 장애인",
+          "27,000원"
+        ],
+        [
+          "국가유공자·한부모",
+          "10,800원"
+        ]
+      ],
+      "total": [
+        "일반 승용차 정가",
+        "54,000원"
+      ],
+      "bottom": "접수할 때 *감면 대상*이라고 말하기",
+      "note": "2026년 12월 한국교통안전공단 검사소, 일반 승용차 종합검사(부하) 기준"
+    },
+    {
+      "type": "cta",
+      "badge": "여기까지 봤으면 저장 꾹!",
+      "lines": [
+        "내 차 검사비는",
+        "*얼마일까?*"
+      ],
+      "bubble": [
+        "프로필 링크에",
+        "*차종별 표* 정리해둠!"
+      ],
+      "sub": "정기·종합검사 수수료와 감면 금액을 한 번에"
+    }
+  ],
+  "caption": "자동차 검사, 지난번처럼 2만 원대인 줄 알았어? 🚗\n\n차를 산 지 몇 해 지나고 등록 지역이 종합검사 대상이면 정기검사가 아니라 종합검사를 받게 돼.\n한국교통안전공단 검사소 기준 일반 승용차는 정기검사 23,000원, 종합검사 54,000원. 31,000원이 더 나와. 경형은 48,000원.\n\n기간을 넘기면 과태료도 붙어. 지연 30일 이내 4만 원, 31일째부터 3일마다 2만 원씩 늘고 115일 이상이면 60만 원.\n\n반대로 줄일 수도 있어. 3자녀 가족·경증 장애인은 30% 감면이라 37,800원, 국가유공자·한부모가족은 80% 감면이라 10,800원. 접수할 때 감면 대상이라고 말하면 돼.\n\n검사 안내 문자 오면 꺼내보게 저장해둬.\n차종별 표랑 감면 금액은 프로필 링크에서 👆\n\n#자동차검사 #종합검사 #자동차종합검사비용 #자동차정기검사 #차량관리 #자동차유지비 #생활꿀팁 #생활비",
+  "posted_id": "17935443267164313",
+  "posted_at": "2026-12-01T23:29:02.978869+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/893219745598798f50f6780dbe36282e8a865cf0/cards/car-comprehensive-inspection-cost/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/893219745598798f50f6780dbe36282e8a865cf0/cards/car-comprehensive-inspection-cost/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/893219745598798f50f6780dbe36282e8a865cf0/cards/car-comprehensive-inspection-cost/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/893219745598798f50f6780dbe36282e8a865cf0/cards/car-comprehensive-inspection-cost/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/893219745598798f50f6780dbe36282e8a865cf0/cards/car-comprehensive-inspection-cost/5.jpg"
+  ]
+}
