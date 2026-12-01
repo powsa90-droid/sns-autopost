@@ -16,7 +16,9 @@
         "가계약금 보내고",
         "*마음 바뀌면*…"
       ],
-      "tag": "#가계약금_반환_기준"
+      "tag": "#가계약금_반환_기준",
+      "style": "note",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -106,5 +108,14 @@
       "sub": "돌려받는 경우·못 받는 경우·내용증명까지"
     }
   ],
-  "caption": "가계약금 24시간 안에만 취소하면 돌려받는 줄 알았지?\n\n그런 기준은 법에 없음.\n대법원 2005다39594 판결은 집·대금·지급방법이 정해졌으면 정식 계약서 없어도 계약이 성립했다고 봤어.\n일부만 보냈어도 해약금 기준은 약정한 계약금이라는 판례(2014다231378)도 있음.\n보내기 전에 '계약 전 취소 시 전액 반환' 한 줄을 문자로 받아두는 게 근거가 돼.\n\n집 보러 다니는 중이면 저장해두고 꺼내봐\n돌려받는 경우·못 받는 경우·내용증명 보내는 법은 프로필 링크에서 👆\n\n#가계약금 #가계약금반환 #전세계약 #월세계약 #부동산계약 #이사준비 #생활꿀팁"
+  "caption": "가계약금 24시간 안에만 취소하면 돌려받는 줄 알았지?\n\n그런 기준은 법에 없음.\n대법원 2005다39594 판결은 집·대금·지급방법이 정해졌으면 정식 계약서 없어도 계약이 성립했다고 봤어.\n일부만 보냈어도 해약금 기준은 약정한 계약금이라는 판례(2014다231378)도 있음.\n보내기 전에 '계약 전 취소 시 전액 반환' 한 줄을 문자로 받아두는 게 근거가 돼.\n\n집 보러 다니는 중이면 저장해두고 꺼내봐\n돌려받는 경우·못 받는 경우·내용증명 보내는 법은 프로필 링크에서 👆\n\n#가계약금 #가계약금반환 #전세계약 #월세계약 #부동산계약 #이사준비 #생활꿀팁",
+  "posted_id": "17917649319282814",
+  "posted_at": "2026-12-01T03:04:00.424575+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6fde3e198bef6cd58a2c69c139d98ec03abac04f/cards/provisional-deposit-refund/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6fde3e198bef6cd58a2c69c139d98ec03abac04f/cards/provisional-deposit-refund/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6fde3e198bef6cd58a2c69c139d98ec03abac04f/cards/provisional-deposit-refund/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6fde3e198bef6cd58a2c69c139d98ec03abac04f/cards/provisional-deposit-refund/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6fde3e198bef6cd58a2c69c139d98ec03abac04f/cards/provisional-deposit-refund/5.jpg"
+  ]
 }
