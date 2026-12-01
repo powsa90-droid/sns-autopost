@@ -16,7 +16,9 @@
         "그냥 계약금만",
         "돌려받고 *끝내면* 손해…"
       ],
-      "tag": "#이삿짐센터_고르는_법"
+      "tag": "#이삿짐센터_고르는_법",
+      "style": "stack",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -111,5 +113,14 @@
       "sub": "견적서 항목부터 취소 배상 예시까지"
     }
   ],
-  "caption": "이삿짐센터가 이사 하루 전에 취소하면 계약금만 돌려받고 끝내? 😮\n\n공정위 이사화물 표준약관 보면 업체가 하루 전에 취소하면 계약금 돌려받고 계약금 4배를 따로 받을 수 있음.\n이사비 150만 원이면 계약금 15만 원, 배상금 60만 원이 기준이야(예시).\n약속 시간보다 2시간 넘게 늦으면 계약 해제하고 6배 청구도 됨.\n짐 깨진 건 받은 날부터 30일 안에 알려야 배상책임이 안 사라져.\n\n이사 앞두고 있으면 저장해두고 꺼내봐\n허가 확인·견적서 항목·취소 배상 정리는 프로필 링크에서 👆\n\n#이삿짐센터 #포장이사 #이사꿀팁 #이사준비 #이사계약금 #생활꿀팁 #자취"
+  "caption": "이삿짐센터가 이사 하루 전에 취소하면 계약금만 돌려받고 끝내? 😮\n\n공정위 이사화물 표준약관 보면 업체가 하루 전에 취소하면 계약금 돌려받고 계약금 4배를 따로 받을 수 있음.\n이사비 150만 원이면 계약금 15만 원, 배상금 60만 원이 기준이야(예시).\n약속 시간보다 2시간 넘게 늦으면 계약 해제하고 6배 청구도 됨.\n짐 깨진 건 받은 날부터 30일 안에 알려야 배상책임이 안 사라져.\n\n이사 앞두고 있으면 저장해두고 꺼내봐\n허가 확인·견적서 항목·취소 배상 정리는 프로필 링크에서 👆\n\n#이삿짐센터 #포장이사 #이사꿀팁 #이사준비 #이사계약금 #생활꿀팁 #자취",
+  "posted_id": "17880744567634927",
+  "posted_at": "2026-12-01T00:50:03.185875+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/7bea7bf828bf42f0f79678612c73cd2b4b5b1e5e/cards/moving-company-how-to-choose/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/7bea7bf828bf42f0f79678612c73cd2b4b5b1e5e/cards/moving-company-how-to-choose/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/7bea7bf828bf42f0f79678612c73cd2b4b5b1e5e/cards/moving-company-how-to-choose/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/7bea7bf828bf42f0f79678612c73cd2b4b5b1e5e/cards/moving-company-how-to-choose/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/7bea7bf828bf42f0f79678612c73cd2b4b5b1e5e/cards/moving-company-how-to-choose/5.jpg"
+  ]
 }
