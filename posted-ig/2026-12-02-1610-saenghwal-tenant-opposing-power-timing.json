@@ -16,7 +16,9 @@
         "대항력은 그날이",
         "*아니래…*"
       ],
-      "tag": "#대항력_발생시점"
+      "tag": "#대항력_발생시점",
+      "style": "note",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -108,5 +110,14 @@
       "sub": "요건, 발생 시점, 가족 전입까지 확인했어요"
     }
   ],
-  "caption": "전입신고 한 날 바로 보증금이 지켜진다고 생각했다면?\n\n대항력은 입주랑 전입신고를 마친 '다음 날 0시'에 생겨.\n그런데 근저당 같은 등기는 접수한 때부터 효력이 생겨서, 이삿날 집주인이 대출을 받으면 그쪽이 먼저야.\n확정일자를 미리 받아 둬도 순위는 똑같이 다음 날 기준이고.\n가족 주민등록을 그 집에 남겨 두면 본인만 잠시 옮겨도 대항력은 유지된다는 판례도 있어.\n\n계약 앞두고 있으면 저장해두고 꺼내봐.\n판례 3개 정리는 프로필 링크에서 👆\n\n#대항력 #전입신고 #확정일자 #전세계약 #보증금지키기 #월세계약 #생활꿀팁 #이사준비"
+  "caption": "전입신고 한 날 바로 보증금이 지켜진다고 생각했다면?\n\n대항력은 입주랑 전입신고를 마친 '다음 날 0시'에 생겨.\n그런데 근저당 같은 등기는 접수한 때부터 효력이 생겨서, 이삿날 집주인이 대출을 받으면 그쪽이 먼저야.\n확정일자를 미리 받아 둬도 순위는 똑같이 다음 날 기준이고.\n가족 주민등록을 그 집에 남겨 두면 본인만 잠시 옮겨도 대항력은 유지된다는 판례도 있어.\n\n계약 앞두고 있으면 저장해두고 꺼내봐.\n판례 3개 정리는 프로필 링크에서 👆\n\n#대항력 #전입신고 #확정일자 #전세계약 #보증금지키기 #월세계약 #생활꿀팁 #이사준비",
+  "posted_id": "17993379471110180",
+  "posted_at": "2026-12-02T07:26:23.402854+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b2e698e11ccd3c091b98d48681b50640377fd150/cards/tenant-opposing-power-timing/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b2e698e11ccd3c091b98d48681b50640377fd150/cards/tenant-opposing-power-timing/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b2e698e11ccd3c091b98d48681b50640377fd150/cards/tenant-opposing-power-timing/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b2e698e11ccd3c091b98d48681b50640377fd150/cards/tenant-opposing-power-timing/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b2e698e11ccd3c091b98d48681b50640377fd150/cards/tenant-opposing-power-timing/5.jpg"
+  ]
 }
