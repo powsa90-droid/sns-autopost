@@ -16,7 +16,9 @@
         "수도는 지역마다",
         "*담당이 달라…*"
       ],
-      "tag": "#수도요금_이사정산"
+      "tag": "#수도요금_이사정산",
+      "style": "sticker",
+      "mood": "sweat"
     },
     {
       "type": "point",
@@ -116,5 +118,14 @@
       "sub": "정산 예시와 서울 사업소 연락처까지 있어요"
     }
   ],
-  "caption": "이사할 때 수도요금, 자동납부 안 끊고 나가면 어떻게 될까?\n\n전기는 한전, 가스는 가스회사지만 수도는 지자체마다 담당이 달라.\n서울은 아리수 요금고객센터에서 이삿날 계량기 숫자로 정산하고, 1개월을 30일로 보고 일할계산해.\n서울시 예시로 44일 동안 37㎥ 쓰면 42,770원.\n새 집 사용자 명의변경은 회원가입 없이 신청하면 즉시 처리돼.\n\n이삿날 꺼내보게 저장해둬.\n메뉴 경로랑 사업소 연락처는 프로필 링크에서 👆\n\n#수도요금 #이사정산 #명의변경 #아리수 #공과금정산 #자취 #이사꿀팁 #살림팁"
+  "caption": "이사할 때 수도요금, 자동납부 안 끊고 나가면 어떻게 될까?\n\n전기는 한전, 가스는 가스회사지만 수도는 지자체마다 담당이 달라.\n서울은 아리수 요금고객센터에서 이삿날 계량기 숫자로 정산하고, 1개월을 30일로 보고 일할계산해.\n서울시 예시로 44일 동안 37㎥ 쓰면 42,770원.\n새 집 사용자 명의변경은 회원가입 없이 신청하면 즉시 처리돼.\n\n이삿날 꺼내보게 저장해둬.\n메뉴 경로랑 사업소 연락처는 프로필 링크에서 👆\n\n#수도요금 #이사정산 #명의변경 #아리수 #공과금정산 #자취 #이사꿀팁 #살림팁",
+  "posted_id": "18027555299929674",
+  "posted_at": "2026-12-02T10:06:22.323567+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1699f74ccec21e595f7db9bb1f9b974658455aa/cards/water-bill-name-change-move/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1699f74ccec21e595f7db9bb1f9b974658455aa/cards/water-bill-name-change-move/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1699f74ccec21e595f7db9bb1f9b974658455aa/cards/water-bill-name-change-move/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1699f74ccec21e595f7db9bb1f9b974658455aa/cards/water-bill-name-change-move/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/c1699f74ccec21e595f7db9bb1f9b974658455aa/cards/water-bill-name-change-move/5.jpg"
+  ]
 }
