@@ -16,7 +16,9 @@
         "언제 요구했는지",
         "*남는 게* 없어…"
       ],
-      "tag": "#보증금반환_내용증명"
+      "tag": "#보증금반환_내용증명",
+      "style": "night",
+      "mood": "sweat"
     },
     {
       "type": "point",
@@ -116,5 +118,14 @@
       "sub": "보내는 시기·양식·요금을 화면으로 확인했어요"
     }
   ],
-  "caption": "보증금 돌려달라는 말, 전화로만 하고 있어?\n\n계약 연장 안 하고 나갈 거면 만기 2개월 전까지 집주인한테 통지가 닿아야 해. 놓치면 같은 조건으로 다시 계약한 걸로 봐.\n내용증명은 인터넷우체국에서 1장 기준 등기통상 4,320원, 익일특급 5,320원.\n등기통상은 접수 다음 날부터 3일 이내 배달이라 기한에 딱 맞추면 늦을 수 있어.\n그리고 내용증명은 보냈다고 법적 효력이 생기는 게 아니라, 언제 뭘 요구했는지 기록을 남기는 용도야.\n\n만기 다가오는 사람은 저장해두고 꺼내봐.\n양식이랑 신청 순서는 프로필 링크에서 👆\n\n#보증금반환 #내용증명 #전세만기 #월세보증금 #인터넷우체국 #전월세 #자취 #이사꿀팁 #생활꿀팁"
+  "caption": "보증금 돌려달라는 말, 전화로만 하고 있어?\n\n계약 연장 안 하고 나갈 거면 만기 2개월 전까지 집주인한테 통지가 닿아야 해. 놓치면 같은 조건으로 다시 계약한 걸로 봐.\n내용증명은 인터넷우체국에서 1장 기준 등기통상 4,320원, 익일특급 5,320원.\n등기통상은 접수 다음 날부터 3일 이내 배달이라 기한에 딱 맞추면 늦을 수 있어.\n그리고 내용증명은 보냈다고 법적 효력이 생기는 게 아니라, 언제 뭘 요구했는지 기록을 남기는 용도야.\n\n만기 다가오는 사람은 저장해두고 꺼내봐.\n양식이랑 신청 순서는 프로필 링크에서 👆\n\n#보증금반환 #내용증명 #전세만기 #월세보증금 #인터넷우체국 #전월세 #자취 #이사꿀팁 #생활꿀팁",
+  "posted_id": "18459152344126361",
+  "posted_at": "2026-12-02T05:06:58.726274+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b51b72b71d7a5e7cf19d3b17af40d1f947d3eb23/cards/deposit-return-certified-mail/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b51b72b71d7a5e7cf19d3b17af40d1f947d3eb23/cards/deposit-return-certified-mail/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b51b72b71d7a5e7cf19d3b17af40d1f947d3eb23/cards/deposit-return-certified-mail/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b51b72b71d7a5e7cf19d3b17af40d1f947d3eb23/cards/deposit-return-certified-mail/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/b51b72b71d7a5e7cf19d3b17af40d1f947d3eb23/cards/deposit-return-certified-mail/5.jpg"
+  ]
 }
