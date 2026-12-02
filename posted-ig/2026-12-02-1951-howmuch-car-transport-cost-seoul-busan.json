@@ -16,7 +16,9 @@
         "같은 길인데",
         "*올라올 땐* 더 내…"
       ],
-      "tag": "#자동차탁송_진짜_요금"
+      "tag": "#자동차탁송_진짜_요금",
+      "style": "stack",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -116,5 +118,14 @@
       "sub": "제주 탁송 · 추가 요금까지 정리"
     }
   ],
-  "caption": "부산에서 서울로 차 보내는 게 더 비싼 거 알았어? 🚗\n\n서울→부산 로드탁송은 업체 세 곳 기준 11만~16만 원.\n같은 구간이라도 올라오는 상행은 1만 원쯤 더 붙고,\n주말·야간이면 1만~2만 원, SUV·수입차면 1만 원 안팎이 또 더해져.\n왕복이면 서울↔부산 27만 원부터 잡아야 해.\n\n차 보낼 일 생기면 꺼내보게 저장해둬\n지역별 요금표·제주 탁송 가격은 프로필 링크에서 👆\n\n#자동차탁송 #탁송비용 #로드탁송 #지방발령 #차량탁송 #자동차꿀팁 #생활꿀팁 #생활비"
+  "caption": "부산에서 서울로 차 보내는 게 더 비싼 거 알았어? 🚗\n\n서울→부산 로드탁송은 업체 세 곳 기준 11만~16만 원.\n같은 구간이라도 올라오는 상행은 1만 원쯤 더 붙고,\n주말·야간이면 1만~2만 원, SUV·수입차면 1만 원 안팎이 또 더해져.\n왕복이면 서울↔부산 27만 원부터 잡아야 해.\n\n차 보낼 일 생기면 꺼내보게 저장해둬\n지역별 요금표·제주 탁송 가격은 프로필 링크에서 👆\n\n#자동차탁송 #탁송비용 #로드탁송 #지방발령 #차량탁송 #자동차꿀팁 #생활꿀팁 #생활비",
+  "posted_id": "18123108439957800",
+  "posted_at": "2026-12-02T12:16:15.367256+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/aa8a13e7137fc4c05ca7a8d672abdaa729093dbd/cards/car-transport-cost-seoul-busan/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/aa8a13e7137fc4c05ca7a8d672abdaa729093dbd/cards/car-transport-cost-seoul-busan/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/aa8a13e7137fc4c05ca7a8d672abdaa729093dbd/cards/car-transport-cost-seoul-busan/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/aa8a13e7137fc4c05ca7a8d672abdaa729093dbd/cards/car-transport-cost-seoul-busan/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/aa8a13e7137fc4c05ca7a8d672abdaa729093dbd/cards/car-transport-cost-seoul-busan/5.jpg"
+  ]
 }
