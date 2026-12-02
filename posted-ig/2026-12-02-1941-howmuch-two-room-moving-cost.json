@@ -16,7 +16,9 @@
         "날짜만 바꿔도",
         "*60만 원*이 왔다갔다…"
       ],
-      "tag": "#투룸이사_진짜_총비용"
+      "tag": "#투룸이사_진짜_총비용",
+      "style": "night",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -113,5 +115,14 @@
       "sub": "원룸과 차이 · 반포장 가격까지 정리"
     }
   ],
-  "caption": "투룸 이사 날짜를 손 없는 날로 잡으면 생기는 일 📦\n\n2.5톤 포장이사는 업체 세 곳 평균 약 91만 5천 원.\n여기에 손 없는 날·월말 할증 10~30%가 붙고,\n엘리베이터가 없어 양쪽 6~10층 사다리차까지 쓰면 약 149만~155만 원까지 올라가.\n날짜만 평일로 옮겨도 27만 원 정도 아낄 수 있어.\n\n이사 날짜 잡기 전에 저장해두고 꺼내봐\n업체별 가격표·원룸과 차이는 프로필 링크에서 👆\n\n#투룸이사 #포장이사 #이사비용 #손없는날 #이사꿀팁 #신혼집 #생활비 #생활꿀팁"
+  "caption": "투룸 이사 날짜를 손 없는 날로 잡으면 생기는 일 📦\n\n2.5톤 포장이사는 업체 세 곳 평균 약 91만 5천 원.\n여기에 손 없는 날·월말 할증 10~30%가 붙고,\n엘리베이터가 없어 양쪽 6~10층 사다리차까지 쓰면 약 149만~155만 원까지 올라가.\n날짜만 평일로 옮겨도 27만 원 정도 아낄 수 있어.\n\n이사 날짜 잡기 전에 저장해두고 꺼내봐\n업체별 가격표·원룸과 차이는 프로필 링크에서 👆\n\n#투룸이사 #포장이사 #이사비용 #손없는날 #이사꿀팁 #신혼집 #생활비 #생활꿀팁",
+  "posted_id": "18104773664646576",
+  "posted_at": "2026-12-02T10:45:11.011260+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/103e07495e8c4b2b79614475ee8bf9dc0a026d6e/cards/two-room-moving-cost/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/103e07495e8c4b2b79614475ee8bf9dc0a026d6e/cards/two-room-moving-cost/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/103e07495e8c4b2b79614475ee8bf9dc0a026d6e/cards/two-room-moving-cost/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/103e07495e8c4b2b79614475ee8bf9dc0a026d6e/cards/two-room-moving-cost/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/103e07495e8c4b2b79614475ee8bf9dc0a026d6e/cards/two-room-moving-cost/5.jpg"
+  ]
 }
