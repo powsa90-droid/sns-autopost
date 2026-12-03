@@ -16,7 +16,9 @@
         "그냥 곱하면",
         "*틀린 금액* 나와…"
       ],
-      "tag": "#월세_복비_계산법"
+      "tag": "#월세_복비_계산법",
+      "style": "sticker",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -113,5 +115,14 @@
       "sub": "보증금 · 월세만 알면 바로 맞춰볼 수 있어요"
     }
   ],
-  "caption": "보증금 500에 월세 40이면 복비 얼마가 맞을까? 🏠\n\n월세는 보증금 + 월세×100으로 거래금액을 구해요. 이게 5천만 원이 안 되면 월세×70으로 다시 계산!\n500/40이면 3,300만 원 × 0.5% = 16만 5천 원.\n1,000/50이면 6,000만 원 × 0.4% = 24만 원.\n서울 기준 5천만 원 미만 0.5%(한도 20만), 5천만~1억 미만 0.4%(한도 30만)이고 부가세는 별도예요.\n\n계약 전에 저장해두고 꺼내봐\n구간별 요율표는 프로필 링크에서 👆\n\n#월세복비 #중개수수료 #원룸구하기 #자취방 #자취 #생활비 #부동산꿀팁"
+  "caption": "보증금 500에 월세 40이면 복비 얼마가 맞을까? 🏠\n\n월세는 보증금 + 월세×100으로 거래금액을 구해요. 이게 5천만 원이 안 되면 월세×70으로 다시 계산!\n500/40이면 3,300만 원 × 0.5% = 16만 5천 원.\n1,000/50이면 6,000만 원 × 0.4% = 24만 원.\n서울 기준 5천만 원 미만 0.5%(한도 20만), 5천만~1억 미만 0.4%(한도 30만)이고 부가세는 별도예요.\n\n계약 전에 저장해두고 꺼내봐\n구간별 요율표는 프로필 링크에서 👆\n\n#월세복비 #중개수수료 #원룸구하기 #자취방 #자취 #생활비 #부동산꿀팁",
+  "posted_id": "17923740549243677",
+  "posted_at": "2026-12-03T05:41:49.707287+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/95f3bb6c7c92304c91869f38c19fae5d2687d630/cards/monthly-rent-brokerage-fee-calc/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/95f3bb6c7c92304c91869f38c19fae5d2687d630/cards/monthly-rent-brokerage-fee-calc/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/95f3bb6c7c92304c91869f38c19fae5d2687d630/cards/monthly-rent-brokerage-fee-calc/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/95f3bb6c7c92304c91869f38c19fae5d2687d630/cards/monthly-rent-brokerage-fee-calc/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/95f3bb6c7c92304c91869f38c19fae5d2687d630/cards/monthly-rent-brokerage-fee-calc/5.jpg"
+  ]
 }
