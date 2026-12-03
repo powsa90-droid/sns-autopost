@@ -16,7 +16,9 @@
         "요율표 안 보면",
         "*달라는 대로* 줌…"
       ],
-      "tag": "#전세3억_복비_상한"
+      "tag": "#전세3억_복비_상한",
+      "style": "night",
+      "mood": "sweat"
     },
     {
       "type": "point",
@@ -120,5 +122,14 @@
       "sub": "보증금·월세만 넣으면 상한이 바로 나와"
     }
   ],
-  "caption": "전세 3억 복비 99만 원이면 비싼 거야? 🏠\n\n전세 1억~6억 원 미만은 상한요율 0.3%라 3억이면 90만 원\n부가세 10%는 별도라 99만 원까지는 요율 안이더라\n근데 보증금 6억 되는 순간 0.4%로 바뀌어서 240만 원, 60만 원 넘게 뜀\n같은 3억이어도 매매는 120만 원\n\n계약 전에 저장해두고 꺼내봐\n보증금별 표·복비 계산기는 프로필 링크에서 👆\n\n#전세복비 #중개수수료 #전세계약 #부동산꿀팁 #신혼집 #자취 #생활꿀팁"
+  "caption": "전세 3억 복비 99만 원이면 비싼 거야? 🏠\n\n전세 1억~6억 원 미만은 상한요율 0.3%라 3억이면 90만 원\n부가세 10%는 별도라 99만 원까지는 요율 안이더라\n근데 보증금 6억 되는 순간 0.4%로 바뀌어서 240만 원, 60만 원 넘게 뜀\n같은 3억이어도 매매는 120만 원\n\n계약 전에 저장해두고 꺼내봐\n보증금별 표·복비 계산기는 프로필 링크에서 👆\n\n#전세복비 #중개수수료 #전세계약 #부동산꿀팁 #신혼집 #자취 #생활꿀팁",
+  "posted_id": "18114749171181910",
+  "posted_at": "2026-12-03T00:34:08.132678+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/3a39a7a9d63cf24229f76ada77057347ab2e52ea/cards/jeonse-300m-brokerage-fee/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/3a39a7a9d63cf24229f76ada77057347ab2e52ea/cards/jeonse-300m-brokerage-fee/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/3a39a7a9d63cf24229f76ada77057347ab2e52ea/cards/jeonse-300m-brokerage-fee/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/3a39a7a9d63cf24229f76ada77057347ab2e52ea/cards/jeonse-300m-brokerage-fee/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/3a39a7a9d63cf24229f76ada77057347ab2e52ea/cards/jeonse-300m-brokerage-fee/5.jpg"
+  ]
 }
