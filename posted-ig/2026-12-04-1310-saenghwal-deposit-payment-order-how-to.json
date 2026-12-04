@@ -16,7 +16,9 @@
         "법원 가지 않고도",
         "*서류로* 끝나는 게 있어…"
       ],
-      "tag": "#보증금_지급명령"
+      "tag": "#보증금_지급명령",
+      "style": "note",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -111,5 +113,14 @@
       "sub": "신청 메뉴 경로랑 이의신청 대처까지"
     }
   ],
-  "caption": "보증금 계속 미루는 집주인이면? 📄\n\n지급명령은 법정에 안 나가고 서류만으로 진행되는 법원 절차예요.\n인지액은 소송의 10분의 1, 5,000만 원 청구면 약 2만 3,000원.\n집주인이 정본 받고 2주 안에 이의 안 하면 확정, 이의하면 소송으로 넘어가요.\n신청은 전자소송포털 서류제출 > 민사서류 > 지급명령(독촉)신청.\n\n보증금 걱정 있으면 저장해두고 꺼내봐\n비용 계산법은 프로필 링크에서 👆\n\n#지급명령 #보증금반환 #전자소송 #세입자 #전세 #이사준비 #생활꿀팁"
+  "caption": "보증금 계속 미루는 집주인이면? 📄\n\n지급명령은 법정에 안 나가고 서류만으로 진행되는 법원 절차예요.\n인지액은 소송의 10분의 1, 5,000만 원 청구면 약 2만 3,000원.\n집주인이 정본 받고 2주 안에 이의 안 하면 확정, 이의하면 소송으로 넘어가요.\n신청은 전자소송포털 서류제출 > 민사서류 > 지급명령(독촉)신청.\n\n보증금 걱정 있으면 저장해두고 꺼내봐\n비용 계산법은 프로필 링크에서 👆\n\n#지급명령 #보증금반환 #전자소송 #세입자 #전세 #이사준비 #생활꿀팁",
+  "posted_id": "18272215189307159",
+  "posted_at": "2026-12-04T05:49:06.773147+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/0e3add1de8318b5dd9cb0f13bb097587d31469fa/cards/deposit-payment-order-how-to/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/0e3add1de8318b5dd9cb0f13bb097587d31469fa/cards/deposit-payment-order-how-to/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/0e3add1de8318b5dd9cb0f13bb097587d31469fa/cards/deposit-payment-order-how-to/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/0e3add1de8318b5dd9cb0f13bb097587d31469fa/cards/deposit-payment-order-how-to/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/0e3add1de8318b5dd9cb0f13bb097587d31469fa/cards/deposit-payment-order-how-to/5.jpg"
+  ]
 }
