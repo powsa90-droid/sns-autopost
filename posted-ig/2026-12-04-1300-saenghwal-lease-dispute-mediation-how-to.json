@@ -16,7 +16,9 @@
         "변호사 안 써도",
         "*1만 원*이면 된대…"
       ],
-      "tag": "#임대차_분쟁조정"
+      "tag": "#임대차_분쟁조정",
+      "style": "stack",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -110,5 +112,14 @@
       "sub": "관할 지부 전화번호까지 한 번에"
     }
   ],
-  "caption": "보증금 안 돌려줄 때, 소송 말고 이것부터? ⚖️\n\n임대차 분쟁조정은 집이 있는 지역의 조정위원회에 온라인·방문·우편·팩스로 신청해요.\n수수료는 다투는 금액 1억 미만이면 1만 원, 처리기간은 60일이 원칙.\n단, 집주인이 응하지 않겠다고 하면 각하돼요.\n조정서에 강제집행 문구가 들어가면 집행권원과 같은 효력!\n\n보증금 걱정 있으면 저장해두고 꺼내봐\n관할 지부랑 수수료표는 프로필 링크에서 👆\n\n#임대차분쟁조정 #보증금반환 #전세보증금 #세입자꿀팁 #이사꿀팁 #생활꿀팁 #자취"
+  "caption": "보증금 안 돌려줄 때, 소송 말고 이것부터? ⚖️\n\n임대차 분쟁조정은 집이 있는 지역의 조정위원회에 온라인·방문·우편·팩스로 신청해요.\n수수료는 다투는 금액 1억 미만이면 1만 원, 처리기간은 60일이 원칙.\n단, 집주인이 응하지 않겠다고 하면 각하돼요.\n조정서에 강제집행 문구가 들어가면 집행권원과 같은 효력!\n\n보증금 걱정 있으면 저장해두고 꺼내봐\n관할 지부랑 수수료표는 프로필 링크에서 👆\n\n#임대차분쟁조정 #보증금반환 #전세보증금 #세입자꿀팁 #이사꿀팁 #생활꿀팁 #자취",
+  "posted_id": "18141300184639532",
+  "posted_at": "2026-12-04T04:43:21.321728+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6185996f0e86ce984bf15c2eb373c928cb54ecdc/cards/lease-dispute-mediation-how-to/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6185996f0e86ce984bf15c2eb373c928cb54ecdc/cards/lease-dispute-mediation-how-to/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6185996f0e86ce984bf15c2eb373c928cb54ecdc/cards/lease-dispute-mediation-how-to/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6185996f0e86ce984bf15c2eb373c928cb54ecdc/cards/lease-dispute-mediation-how-to/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/6185996f0e86ce984bf15c2eb373c928cb54ecdc/cards/lease-dispute-mediation-how-to/5.jpg"
+  ]
 }
