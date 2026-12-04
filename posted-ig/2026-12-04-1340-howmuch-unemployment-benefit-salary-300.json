@@ -16,7 +16,9 @@
         "60%라더니",
         "계산이 *안 맞아*…"
       ],
-      "tag": "#실업급여_월급300_현실"
+      "tag": "#실업급여_월급300_현실",
+      "style": "sticker",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -108,5 +110,14 @@
       "sub": "퇴사 전 3개월 급여만 넣으면 바로 나와요"
     }
   ],
-  "caption": "월급 200이랑 300, 실업급여는 왜 똑같이 나올까?\n\n월급 300이면 평균임금 60%가 하루 58,696원인데, 2026년 하한액 66,048원보다 낮아서 하한액을 받아. 30일이면 약 198만 원, 150일이면 990만 7,200원.\n계산값이 하한액을 넘으려면 월급이 약 338만 원은 돼야 해.\n2027년엔 주 6일 지급으로 바뀔 예정이라 하한액 적용자의 한 달 수령액이 약 176만 원으로 줄어들어.\n\n퇴사 전에 저장해두고 꺼내봐\n월급별 표랑 계산기는 프로필 링크에서 👆\n\n#실업급여 #실업급여계산 #구직급여 #퇴사 #퇴사준비 #직장인 #생활비 #월급관리"
+  "caption": "월급 200이랑 300, 실업급여는 왜 똑같이 나올까?\n\n월급 300이면 평균임금 60%가 하루 58,696원인데, 2026년 하한액 66,048원보다 낮아서 하한액을 받아. 30일이면 약 198만 원, 150일이면 990만 7,200원.\n계산값이 하한액을 넘으려면 월급이 약 338만 원은 돼야 해.\n2027년엔 주 6일 지급으로 바뀔 예정이라 하한액 적용자의 한 달 수령액이 약 176만 원으로 줄어들어.\n\n퇴사 전에 저장해두고 꺼내봐\n월급별 표랑 계산기는 프로필 링크에서 👆\n\n#실업급여 #실업급여계산 #구직급여 #퇴사 #퇴사준비 #직장인 #생활비 #월급관리",
+  "posted_id": "18099078527315804",
+  "posted_at": "2026-12-04T08:18:57.721792+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/082a83fba35875da0dc5f65359c234d73521193c/cards/unemployment-benefit-salary-300/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/082a83fba35875da0dc5f65359c234d73521193c/cards/unemployment-benefit-salary-300/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/082a83fba35875da0dc5f65359c234d73521193c/cards/unemployment-benefit-salary-300/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/082a83fba35875da0dc5f65359c234d73521193c/cards/unemployment-benefit-salary-300/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/082a83fba35875da0dc5f65359c234d73521193c/cards/unemployment-benefit-salary-300/5.jpg"
+  ]
 }
