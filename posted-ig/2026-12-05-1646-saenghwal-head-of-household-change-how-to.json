@@ -16,7 +16,9 @@
         "신청만 하면",
         "*끝난 줄* 알았지…"
       ],
-      "tag": "#세대주_변경_방법"
+      "tag": "#세대주_변경_방법",
+      "style": "sticker",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -110,5 +112,14 @@
       "sub": "같은 집에서 바꿀 때 · 이사하며 바꿀 때"
     }
   ],
-  "caption": "세대주 변경, 8일 지나면 생기는 일 🏠\n\n정부24에서 신청해도 바뀌는 세대주(세대원)가 '세대주 확인'을 8일 안에 안 하면 자동 취소돼요.\n메뉴 이름은 '주민등록정정(말소)신고' → '세대주변경' 선택.\n수수료 없고, 업무시간에 내면 3시간 안에 처리.\n이사하면서 바꾸려면 전입신고 때 '세대합가'를 고르면 돼요.\n\n필요할 때 꺼내 보게 저장해둬\n경우별 순서는 프로필 링크에서 👆\n\n#세대주변경 #정부24 #전입신고 #주민등록 #이사준비 #생활꿀팁 #살림팁"
+  "caption": "세대주 변경, 8일 지나면 생기는 일 🏠\n\n정부24에서 신청해도 바뀌는 세대주(세대원)가 '세대주 확인'을 8일 안에 안 하면 자동 취소돼요.\n메뉴 이름은 '주민등록정정(말소)신고' → '세대주변경' 선택.\n수수료 없고, 업무시간에 내면 3시간 안에 처리.\n이사하면서 바꾸려면 전입신고 때 '세대합가'를 고르면 돼요.\n\n필요할 때 꺼내 보게 저장해둬\n경우별 순서는 프로필 링크에서 👆\n\n#세대주변경 #정부24 #전입신고 #주민등록 #이사준비 #생활꿀팁 #살림팁",
+  "posted_id": "18507602629099718",
+  "posted_at": "2026-12-05T08:40:06.543821+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/d5cac49f14391d7262e11438311889674098c64b/cards/head-of-household-change-how-to/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/d5cac49f14391d7262e11438311889674098c64b/cards/head-of-household-change-how-to/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/d5cac49f14391d7262e11438311889674098c64b/cards/head-of-household-change-how-to/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/d5cac49f14391d7262e11438311889674098c64b/cards/head-of-household-change-how-to/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/d5cac49f14391d7262e11438311889674098c64b/cards/head-of-household-change-how-to/5.jpg"
+  ]
 }
