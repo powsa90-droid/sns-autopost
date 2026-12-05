@@ -16,7 +16,9 @@
         "관리사무소가",
         "*돌려주는 줄* 알았지…"
       ],
-      "tag": "#선수관리비_돌려받기"
+      "tag": "#선수관리비_돌려받기",
+      "style": "night",
+      "mood": "sweat"
     },
     {
       "type": "point",
@@ -112,5 +114,14 @@
       "sub": "집 팔 때 · 세입자로 나갈 때 나눠서"
     }
   ],
-  "caption": "선수관리비, 이사 나갈 때 돌려받을 수 있을까? 🏢\n\n선수관리비(관리비예치금)는 공동주택관리법상 소유자에게 걷고, 소유자가 소유권을 잃을 때 돌려주는 돈이에요.\n미납 관리비가 있으면 정산하고 남은 금액만 반환.\n세입자에게 돌려주라는 규정은 없어서, 세입자가 냈다면 집주인과 협의해야 해요.\n장기수선충당금은 근거 조문이 따로 있어요.\n\n이사 전에 저장해두고 꺼내봐\n조문 정리는 프로필 링크에서 👆\n\n#선수관리비 #관리비예치금 #아파트관리비 #이사정산 #세입자꿀팁 #생활꿀팁 #이사꿀팁"
+  "caption": "선수관리비, 이사 나갈 때 돌려받을 수 있을까? 🏢\n\n선수관리비(관리비예치금)는 공동주택관리법상 소유자에게 걷고, 소유자가 소유권을 잃을 때 돌려주는 돈이에요.\n미납 관리비가 있으면 정산하고 남은 금액만 반환.\n세입자에게 돌려주라는 규정은 없어서, 세입자가 냈다면 집주인과 협의해야 해요.\n장기수선충당금은 근거 조문이 따로 있어요.\n\n이사 전에 저장해두고 꺼내봐\n조문 정리는 프로필 링크에서 👆\n\n#선수관리비 #관리비예치금 #아파트관리비 #이사정산 #세입자꿀팁 #생활꿀팁 #이사꿀팁",
+  "posted_id": "18041500652853515",
+  "posted_at": "2026-12-05T09:41:04.109877+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/9939c7029f5ef2efef0710a4c0690d1804b2e163/cards/apartment-maintenance-deposit-refund/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/9939c7029f5ef2efef0710a4c0690d1804b2e163/cards/apartment-maintenance-deposit-refund/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/9939c7029f5ef2efef0710a4c0690d1804b2e163/cards/apartment-maintenance-deposit-refund/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/9939c7029f5ef2efef0710a4c0690d1804b2e163/cards/apartment-maintenance-deposit-refund/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/9939c7029f5ef2efef0710a4c0690d1804b2e163/cards/apartment-maintenance-deposit-refund/5.jpg"
+  ]
 }
