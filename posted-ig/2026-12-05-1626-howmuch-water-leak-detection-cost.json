@@ -16,7 +16,9 @@
         "탐지만 해도",
         "*돈이 꽤* 나와…"
       ],
-      "tag": "#누수탐지_진짜_비용"
+      "tag": "#누수탐지_진짜_비용",
+      "style": "note",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -113,5 +115,14 @@
       "sub": "아파트 · 빌라 · 수리까지 한눈에 비교"
     }
   ],
-  "caption": "아랫집 천장 젖었다면 얼마 나올까? 💧\n\n누수탐지만 해도 아파트(계량기 1대)는 20만~30만 원\n빌라처럼 계량기를 같이 쓰면 50만~80만 원까지 올라감\n바닥 깨고 배관 고치는 데까지 가면 총 50만~150만 원\n업체 4곳 공개 금액 시작가 평균은 약 16만 원이었음\n\n서울은 누수로 많이 나온 수도요금도 고지서 받고 90일 안에 신청하면 누수량의 최대 50%까지 감액돼\n\n견적 받기 전에 저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#누수탐지 #누수탐지비용 #아파트누수 #빌라누수 #집수리 #생활꿀팁 #생활비 #자취"
+  "caption": "아랫집 천장 젖었다면 얼마 나올까? 💧\n\n누수탐지만 해도 아파트(계량기 1대)는 20만~30만 원\n빌라처럼 계량기를 같이 쓰면 50만~80만 원까지 올라감\n바닥 깨고 배관 고치는 데까지 가면 총 50만~150만 원\n업체 4곳 공개 금액 시작가 평균은 약 16만 원이었음\n\n서울은 누수로 많이 나온 수도요금도 고지서 받고 90일 안에 신청하면 누수량의 최대 50%까지 감액돼\n\n견적 받기 전에 저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#누수탐지 #누수탐지비용 #아파트누수 #빌라누수 #집수리 #생활꿀팁 #생활비 #자취",
+  "posted_id": "18136603543842866",
+  "posted_at": "2026-12-05T07:30:57.434478+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/33a16555a11739e24073fe1664a5f0b733790b09/cards/water-leak-detection-cost/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/33a16555a11739e24073fe1664a5f0b733790b09/cards/water-leak-detection-cost/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/33a16555a11739e24073fe1664a5f0b733790b09/cards/water-leak-detection-cost/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/33a16555a11739e24073fe1664a5f0b733790b09/cards/water-leak-detection-cost/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/33a16555a11739e24073fe1664a5f0b733790b09/cards/water-leak-detection-cost/5.jpg"
+  ]
 }
