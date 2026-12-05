@@ -16,7 +16,9 @@
         "본인부담 0%인데",
         "*왜 돈이* 나올까…"
       ],
-      "tag": "#자연분만_진짜_병원비"
+      "tag": "#자연분만_진짜_병원비",
+      "style": "stack",
+      "mood": "sweat"
     },
     {
       "type": "point",
@@ -113,5 +115,14 @@
       "sub": "병실 · 바우처 잔액별 금액 한눈에"
     }
   ],
-  "caption": "자연분만 4인실 vs 1인실 얼마 차이 날까? 👶\n\n자연분만은 건강보험 본인부담 0%인데 식대 절반이랑 병실 차액은 따로 나가\n일산차병원 계산기로 2박 3일 보면 4인실 15만 5천 원, 1인실 54만 5천 원\n병실만 바꿨는데 39만 원 차이임\n임신·출산 바우처 잔액이 30만 원 남았다면 4인실·2인실은 현금 0원, 1인실은 24만 5천 원\n\n출산 전에 저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#자연분만 #자연분만비용 #출산비용 #출산준비 #임신바우처 #예비맘 #생활꿀팁 #육아"
+  "caption": "자연분만 4인실 vs 1인실 얼마 차이 날까? 👶\n\n자연분만은 건강보험 본인부담 0%인데 식대 절반이랑 병실 차액은 따로 나가\n일산차병원 계산기로 2박 3일 보면 4인실 15만 5천 원, 1인실 54만 5천 원\n병실만 바꿨는데 39만 원 차이임\n임신·출산 바우처 잔액이 30만 원 남았다면 4인실·2인실은 현금 0원, 1인실은 24만 5천 원\n\n출산 전에 저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#자연분만 #자연분만비용 #출산비용 #출산준비 #임신바우처 #예비맘 #생활꿀팁 #육아",
+  "posted_id": "18082161302431450",
+  "posted_at": "2026-12-05T07:41:46.644069+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a911e38178975c0642a2d7c8d6c832664ea84678/cards/natural-birth-cost/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a911e38178975c0642a2d7c8d6c832664ea84678/cards/natural-birth-cost/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a911e38178975c0642a2d7c8d6c832664ea84678/cards/natural-birth-cost/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a911e38178975c0642a2d7c8d6c832664ea84678/cards/natural-birth-cost/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a911e38178975c0642a2d7c8d6c832664ea84678/cards/natural-birth-cost/5.jpg"
+  ]
 }
