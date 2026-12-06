@@ -16,7 +16,9 @@
         "한 통 가격만 보면",
         "*큰코다쳐*…"
       ],
-      "tag": "#쌍둥이_분유값_현실"
+      "tag": "#쌍둥이_분유값_현실",
+      "style": "stack",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -104,5 +106,14 @@
       "sub": "한 통 가격만 알면 한 달 비용이 바로 나와요"
     }
   ],
-  "caption": "쌍둥이 분유값, 한 달에 얼마인지 알아?\n800g 한 통이 4~5일이면 비어서 한 달에 6~7.5통이 나감\n한 통 2만 원대면 12만~15만 원, 3만 원이면 18만~23만 원\n같은 분유도 낱통이랑 묶음이 한 통 5천 원 넘게 차이 나더라\n신생아 때 한 명당 100~120ml씩 하루 7~8번 먹였는데 둘이니 금방이더라\n분유 바꿀 땐 가격만 보지 말고 소화·변 상태부터 보면서 천천히\n젖병·소독기·분유포트까지 처음에 40만~50만 원은 따로 들었음\n저장해두고 장 볼 때 꺼내봐\n자세한 표는 프로필 링크에서 👆\n#분유값 #쌍둥이육아 #분유추천 #육아비용 #육아꿀팁 #생활비 #신생아"
+  "caption": "쌍둥이 분유값, 한 달에 얼마인지 알아?\n800g 한 통이 4~5일이면 비어서 한 달에 6~7.5통이 나감\n한 통 2만 원대면 12만~15만 원, 3만 원이면 18만~23만 원\n같은 분유도 낱통이랑 묶음이 한 통 5천 원 넘게 차이 나더라\n신생아 때 한 명당 100~120ml씩 하루 7~8번 먹였는데 둘이니 금방이더라\n분유 바꿀 땐 가격만 보지 말고 소화·변 상태부터 보면서 천천히\n젖병·소독기·분유포트까지 처음에 40만~50만 원은 따로 들었음\n저장해두고 장 볼 때 꺼내봐\n자세한 표는 프로필 링크에서 👆\n#분유값 #쌍둥이육아 #분유추천 #육아비용 #육아꿀팁 #생활비 #신생아",
+  "posted_id": "17971797903212848",
+  "posted_at": "2026-12-06T11:30:21.071903+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/54c62dfdd79cb2483ea47011258c3f7386257631/cards/formula-cost-per-month/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/54c62dfdd79cb2483ea47011258c3f7386257631/cards/formula-cost-per-month/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/54c62dfdd79cb2483ea47011258c3f7386257631/cards/formula-cost-per-month/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/54c62dfdd79cb2483ea47011258c3f7386257631/cards/formula-cost-per-month/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/54c62dfdd79cb2483ea47011258c3f7386257631/cards/formula-cost-per-month/5.jpg"
+  ]
 }
