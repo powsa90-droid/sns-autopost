@@ -16,7 +16,9 @@
         "서명 한 번에",
         "*보증금* 순서가 걸려있어…"
       ],
-      "tag": "#확인설명서_보는_순서"
+      "tag": "#확인설명서_보는_순서",
+      "style": "note",
+      "mood": "smile"
     },
     {
       "type": "point",
@@ -112,5 +114,14 @@
       "sub": "권리관계부터 중개보수까지 실제 계약 경험으로 정리"
     }
   ],
-  "caption": "전세 계약 때 이 종이 그냥 넘기지 마 📄\n\n중개대상물 확인설명서, 서명만 하고 넘기기 쉬운데\n권리관계 칸에 근저당이 있으면 내 보증금 순서가 걸린 문제임.\n설명 항목은 법으로 12가지, 중개사는 등기부 같은 근거자료를 보여주며 설명해야 하고 설명서는 3년 보존해.\n보는 순서는 권리관계 → 시설·관리비 → 중개보수.\n\n계약 전에 저장해두고 꺼내봐\n자세한 칸별 설명은 프로필 링크에서 👆\n\n#확인설명서 #전세계약 #근저당 #전세꿀팁 #이사꿀팁 #생활꿀팁 #자취"
+  "caption": "전세 계약 때 이 종이 그냥 넘기지 마 📄\n\n중개대상물 확인설명서, 서명만 하고 넘기기 쉬운데\n권리관계 칸에 근저당이 있으면 내 보증금 순서가 걸린 문제임.\n설명 항목은 법으로 12가지, 중개사는 등기부 같은 근거자료를 보여주며 설명해야 하고 설명서는 3년 보존해.\n보는 순서는 권리관계 → 시설·관리비 → 중개보수.\n\n계약 전에 저장해두고 꺼내봐\n자세한 칸별 설명은 프로필 링크에서 👆\n\n#확인설명서 #전세계약 #근저당 #전세꿀팁 #이사꿀팁 #생활꿀팁 #자취",
+  "posted_id": "18123696259762798",
+  "posted_at": "2026-12-07T23:34:28.136806+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f940d945745d6b4e1be21835c5a2430da3f07f54/cards/brokerage-property-disclosure-how-to-read/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f940d945745d6b4e1be21835c5a2430da3f07f54/cards/brokerage-property-disclosure-how-to-read/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f940d945745d6b4e1be21835c5a2430da3f07f54/cards/brokerage-property-disclosure-how-to-read/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f940d945745d6b4e1be21835c5a2430da3f07f54/cards/brokerage-property-disclosure-how-to-read/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/f940d945745d6b4e1be21835c5a2430da3f07f54/cards/brokerage-property-disclosure-how-to-read/5.jpg"
+  ]
 }
