@@ -16,7 +16,9 @@
         "빠진 사람 밥값도",
         "*그대로* 낼 수 있어…"
       ],
-      "tag": "#워크숍_1인당_예산"
+      "tag": "#워크숍_1인당_예산",
+      "style": "sticker",
+      "mood": "wink"
     },
     {
       "type": "point",
@@ -110,5 +112,14 @@
       "sub": "12만·15만·18만 원 기준 인원별 총예산"
     }
   ],
-  "caption": "워크숍 견적, 1인당 금액만 보고 계약하지 마\n당일 워크숍 1인당 15만 원이면 70명은 1,050만 원.\n직전에 5명만 바뀌어도 75만 원이 왔다 갔다 해.\n최소 보장 인원이랑 인원 변경 마감일 안 보면 빠진 사람 밥값도 낼 수 있어.\n저장해두고 다음 행사 때 꺼내봐\n인원별 예산표는 프로필 링크에서 👆\n\n#워크숍 #워크숍비용 #회사워크숍 #총무 #경영지원 #행사준비 #직장인"
+  "caption": "워크숍 견적, 1인당 금액만 보고 계약하지 마\n당일 워크숍 1인당 15만 원이면 70명은 1,050만 원.\n직전에 5명만 바뀌어도 75만 원이 왔다 갔다 해.\n최소 보장 인원이랑 인원 변경 마감일 안 보면 빠진 사람 밥값도 낼 수 있어.\n저장해두고 다음 행사 때 꺼내봐\n인원별 예산표는 프로필 링크에서 👆\n\n#워크숍 #워크숍비용 #회사워크숍 #총무 #경영지원 #행사준비 #직장인",
+  "posted_id": "18120377003332823",
+  "posted_at": "2026-12-07T23:43:47.415623+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/492e4561758c0ed571aa16b074f17c464ccea097/cards/company-workshop-cost-per-person/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/492e4561758c0ed571aa16b074f17c464ccea097/cards/company-workshop-cost-per-person/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/492e4561758c0ed571aa16b074f17c464ccea097/cards/company-workshop-cost-per-person/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/492e4561758c0ed571aa16b074f17c464ccea097/cards/company-workshop-cost-per-person/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/492e4561758c0ed571aa16b074f17c464ccea097/cards/company-workshop-cost-per-person/5.jpg"
+  ]
 }
