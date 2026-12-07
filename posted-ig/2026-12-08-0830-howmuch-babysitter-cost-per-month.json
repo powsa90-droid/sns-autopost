@@ -16,7 +16,9 @@
         "시급만 보면",
         "*큰코다쳐*…"
       ],
-      "tag": "#베이비시터_한달_진짜비용"
+      "tag": "#베이비시터_한달_진짜비용",
+      "style": "night",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -112,5 +114,14 @@
       "sub": "시급별·소득유형별 한 달 비용 정리"
     }
   ],
-  "caption": "쌍둥이 베이비시터, 한 달에 얼마 들까?\n평일 하루 7시간 반이면 한 달 165시간이야.\n시급 1만 5천 원이면 약 248만 원, 최저임금 시급으로 쳐도 약 170만 원.\n정부 아이돌봄은 소득유형에 따라 같은 시간에 약 32만~211만 원.\n쌍둥이라 돌보미 2명을 연계하면 아동 추가 할인 없이 2배가 돼.\n저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#베이비시터 #베이비시터비용 #아이돌봄서비스 #쌍둥이육아 #육아비용 #생활비 #생활꿀팁"
+  "caption": "쌍둥이 베이비시터, 한 달에 얼마 들까?\n평일 하루 7시간 반이면 한 달 165시간이야.\n시급 1만 5천 원이면 약 248만 원, 최저임금 시급으로 쳐도 약 170만 원.\n정부 아이돌봄은 소득유형에 따라 같은 시간에 약 32만~211만 원.\n쌍둥이라 돌보미 2명을 연계하면 아동 추가 할인 없이 2배가 돼.\n저장해두고 꺼내봐\n자세한 표는 프로필 링크에서 👆\n\n#베이비시터 #베이비시터비용 #아이돌봄서비스 #쌍둥이육아 #육아비용 #생활비 #생활꿀팁",
+  "posted_id": "18485283259119412",
+  "posted_at": "2026-12-07T23:31:48.083827+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/51cf6bc42e07b2f8f5d97cf0bf7e8d5d30808b38/cards/babysitter-cost-per-month/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/51cf6bc42e07b2f8f5d97cf0bf7e8d5d30808b38/cards/babysitter-cost-per-month/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/51cf6bc42e07b2f8f5d97cf0bf7e8d5d30808b38/cards/babysitter-cost-per-month/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/51cf6bc42e07b2f8f5d97cf0bf7e8d5d30808b38/cards/babysitter-cost-per-month/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/51cf6bc42e07b2f8f5d97cf0bf7e8d5d30808b38/cards/babysitter-cost-per-month/5.jpg"
+  ]
 }
