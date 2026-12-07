@@ -1,0 +1,121 @@
+{
+  "publish_at": "2026-12-07T11:26:00+09:00",
+  "site": "howmuch",
+  "slug": "year-end-party-cost-per-person",
+  "link": "https://howmuchnote.com/year-end-party-cost-per-person/",
+  "cards": [
+    {
+      "type": "cover",
+      "badge": "송년회 총무한테 태그해서 알려주기",
+      "lines": [
+        "송년회 70명",
+        "1인당",
+        "*얼마 잡아야 해?*"
+      ],
+      "bubble": [
+        "식사비만 잡으면",
+        "*예산 모자라*…"
+      ],
+      "tag": "#송년회_1인당_진짜_비용",
+      "style": "note",
+      "mood": "wink"
+    },
+    {
+      "type": "point",
+      "kicker": "식사비 말고도",
+      "title": [
+        "이건 다",
+        "*따로* 나가"
+      ],
+      "rows": [
+        [
+          "경품",
+          "약 100만 원",
+          "70명 기준"
+        ],
+        [
+          "장소·기타 준비",
+          "약 40만 원",
+          "70명 기준"
+        ]
+      ],
+      "bubble": [
+        "술 추가 주문까지",
+        "*당일에* 붙어…"
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "인원 바뀌면",
+      "title": [
+        "정산이",
+        "*꼬여*"
+      ],
+      "rows": [
+        [
+          "최종 인원 확정",
+          "예약 전 미리"
+        ],
+        [
+          "주류·음료",
+          "포함 여부 확인"
+        ]
+      ],
+      "bubble": [
+        "당일 불참자 돈도",
+        "*낼 수 있어*…"
+      ]
+    },
+    {
+      "type": "sum",
+      "kicker": "그래서 진짜 총액",
+      "title": [
+        "70명 송년회",
+        "*실제 지출*"
+      ],
+      "rows": [
+        [
+          "식사·주류",
+          "1인 약 5만 5천 원"
+        ],
+        [
+          "경품",
+          "1인 약 1만 4천 원"
+        ],
+        [
+          "장소·기타",
+          "1인 약 5천~6천 원"
+        ]
+      ],
+      "total": [
+        "70명 합계",
+        "약 525만 원"
+      ],
+      "bottom": "1인당 *약 7만 5천 원*",
+      "note": "임직원 70명 한식당 송년회 실제 영수증 기준"
+    },
+    {
+      "type": "cta",
+      "badge": "여기까지 봤으면 저장 꾹!",
+      "lines": [
+        "우리 회사 송년회는",
+        "*얼마일까?*"
+      ],
+      "bubble": [
+        "프로필 링크에",
+        "*인원별 예산표* 있어!"
+      ],
+      "sub": "30명·50명·100명 총예산까지 정리"
+    }
+  ],
+  "caption": "송년회 70명, 1인당 얼마 잡아야 할까?\n\n식사·주류만 1인당 약 5만 5천 원.\n경품 약 100만 원, 장소·기타 준비비도 따로 붙어서\n70명 실제 지출은 약 525만 원, 1인당 약 7만 5천 원이었어.\n인원이 당일에 바뀌면 정산도 꼬이니 확정일은 미리 정해둬야 함.\n\n저장해두고 송년회 준비할 때 꺼내봐\n인원별 예산표는 프로필 링크에서 👆\n\n#송년회 #송년회비용 #회사송년회 #총무 #경영지원 #연말행사 #직장인꿀팁",
+  "posted_id": "17913965265571858",
+  "posted_at": "2026-12-07T03:04:51.086830+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a95835ac0e1dfb5122bac8099e85666ecfced5c6/cards/year-end-party-cost-per-person/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a95835ac0e1dfb5122bac8099e85666ecfced5c6/cards/year-end-party-cost-per-person/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a95835ac0e1dfb5122bac8099e85666ecfced5c6/cards/year-end-party-cost-per-person/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a95835ac0e1dfb5122bac8099e85666ecfced5c6/cards/year-end-party-cost-per-person/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/a95835ac0e1dfb5122bac8099e85666ecfced5c6/cards/year-end-party-cost-per-person/5.jpg"
+  ]
+}
