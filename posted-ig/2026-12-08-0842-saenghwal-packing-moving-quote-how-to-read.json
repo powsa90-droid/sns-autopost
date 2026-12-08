@@ -16,7 +16,9 @@
         "총액만 보면",
         "*별도 칸*을 놓쳐…"
       ],
-      "tag": "#포장이사_견적서_보는법"
+      "tag": "#포장이사_견적서_보는법",
+      "style": "stack",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -107,5 +109,14 @@
       "sub": "세 곳 비교한 실제 경험과 추가요금 막는 기준"
     }
   ],
-  "caption": "포장이사 견적 40만 원 차이 나는 이유\n\n세 곳 견적 받아보니 같은 집인데 120만~160만 원까지 갈렸음.\n차이 상당 부분은 사다리차·에어컨이 포함이냐 별도냐였고,\n표준약관상 계약서 운임을 넘겨 받거나 수고비를 따로 받을 수 없어.\n계약금은 운임의 10%, 잔금은 정리 끝난 뒤.\n\n이사 전에 저장해두고 꺼내봐\n견적서 체크할 칸은 프로필 링크에서 👆\n\n#포장이사 #이사견적 #이사비용 #이사준비 #생활꿀팁 #살림팁"
+  "caption": "포장이사 견적 40만 원 차이 나는 이유\n\n세 곳 견적 받아보니 같은 집인데 120만~160만 원까지 갈렸음.\n차이 상당 부분은 사다리차·에어컨이 포함이냐 별도냐였고,\n표준약관상 계약서 운임을 넘겨 받거나 수고비를 따로 받을 수 없어.\n계약금은 운임의 10%, 잔금은 정리 끝난 뒤.\n\n이사 전에 저장해두고 꺼내봐\n견적서 체크할 칸은 프로필 링크에서 👆\n\n#포장이사 #이사견적 #이사비용 #이사준비 #생활꿀팁 #살림팁",
+  "posted_id": "18121633478275587",
+  "posted_at": "2026-12-08T00:42:57.263348+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/21f4d96b0c0ff6caa798ecd973c3b4b66fce8204/cards/packing-moving-quote-how-to-read/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/21f4d96b0c0ff6caa798ecd973c3b4b66fce8204/cards/packing-moving-quote-how-to-read/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/21f4d96b0c0ff6caa798ecd973c3b4b66fce8204/cards/packing-moving-quote-how-to-read/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/21f4d96b0c0ff6caa798ecd973c3b4b66fce8204/cards/packing-moving-quote-how-to-read/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/21f4d96b0c0ff6caa798ecd973c3b4b66fce8204/cards/packing-moving-quote-how-to-read/5.jpg"
+  ]
 }
