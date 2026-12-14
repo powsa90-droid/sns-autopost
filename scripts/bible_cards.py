@@ -1,11 +1,11 @@
-"""성경풀이노트 인스타 카드뉴스 렌더러.
+"""바이블물음표 인스타 카드뉴스 렌더러.
 
 ig_cards.py와 같은 인터페이스: validate(item), render(item, out_dir, chrome=None) -> [경로...]
 item["kind"] == "bible" 인 글에만 쓴다. HTML을 만들어 Playwright(Chrome)로 1080x1350 JPEG를 찍는다.
 
 카드 종류: cover · point · views · flow · link · end  (cover로 시작, end로 끝, 3~10장)
 양식(theme) 4종: paper(크림·네이비 세리프) · night(남색·금) · sage(세이지·올리브) · ink(흰·검정 고딕)
-theme를 적지 않으면 posted-ig/ 최근 성경풀이 글과 겹치지 않게 자동으로 고른다.
+theme를 적지 않으면 posted-ig/ 최근 바이블물음표 글과 겹치지 않게 자동으로 고른다.
 상단 띠: 왼쪽 ref(예: "창세기 15장"), 오른쪽 topic(예: "당시 풍습"). 회차 정보는 카드에 찍지 않는다.
 """
 import glob
@@ -16,8 +16,8 @@ import random
 import re
 
 W, H = 1080, 1350
-BRAND = "성경풀이노트"
-HANDLE = "@bible.puri.note"
+BRAND = "바이블물음표"
+HANDLE = "@bible.mulumpyo"
 THEMES = ["paper", "night", "sage", "ink"]
 TYPES = {"cover", "point", "views", "flow", "link", "end"}
 
