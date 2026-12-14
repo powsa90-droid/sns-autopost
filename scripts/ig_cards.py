@@ -467,6 +467,25 @@ def render(item, out_dir, chrome=None):
     return paths
 
 
+
+# ---- 바이블물음표(kind: "bible") 분기: 성경 카드 글은 bible_cards.py가 그린다 ----
+import bible_cards as _bible
+
+_validate_orig, _render_orig = validate, render
+
+
+def validate(item):
+    if item.get("kind") == "bible":
+        return _bible.validate(item)
+    return _validate_orig(item)
+
+
+def render(item, out_dir, chrome=None):
+    if item.get("kind") == "bible":
+        return _bible.render(item, out_dir, chrome)
+    return _render_orig(item, out_dir, chrome)
+
+
 if __name__ == "__main__":
     src, out = sys.argv[1], sys.argv[2]
     with open(src, encoding="utf-8") as f:
