@@ -16,7 +16,9 @@
         "보증금 많이 걸면",
         "*보험도 못 들 수*…"
       ],
-      "tag": "#전세가율_계산법"
+      "tag": "#전세가율_계산법",
+      "style": "sticker",
+      "mood": "wow"
     },
     {
       "type": "point",
@@ -113,5 +115,14 @@
       "sub": "실거래가 찾는 법부터 HUG 기준까지"
     }
   ],
-  "caption": "전세 도장 찍기 전에 이 계산 먼저 🧮\n전세가율 = 보증금 ÷ 매매가 × 100. 나눗셈 한 번이면 끝\n근데 HUG 전세보증보험은 보증금에 근저당까지 더해서 주택가격의 90% 넘으면 가입이 안 됨\n근저당만 주택가격 60% 넘어도 안 되고\n빌라는 공시가격 × 140% × 90%, 그러니까 공시가격의 126%가 상한선\n매매가는 호가 말고 실거래가로 넣어야 함. 호가로 넣으면 전세가율이 낮게 나와서 괜히 안심하게 됨\n\n계약 앞두고 있으면 저장해두고 꺼내봐\n실거래가 찾는 법이랑 조회 사이트는 프로필 링크에서 👆\n\n#전세가율 #전세계약 #전세보증보험 #빌라전세 #전세사기예방 #부동산꿀팁 #생활꿀팁 #이사준비"
+  "caption": "전세 도장 찍기 전에 이 계산 먼저 🧮\n전세가율 = 보증금 ÷ 매매가 × 100. 나눗셈 한 번이면 끝\n근데 HUG 전세보증보험은 보증금에 근저당까지 더해서 주택가격의 90% 넘으면 가입이 안 됨\n근저당만 주택가격 60% 넘어도 안 되고\n빌라는 공시가격 × 140% × 90%, 그러니까 공시가격의 126%가 상한선\n매매가는 호가 말고 실거래가로 넣어야 함. 호가로 넣으면 전세가율이 낮게 나와서 괜히 안심하게 됨\n\n계약 앞두고 있으면 저장해두고 꺼내봐\n실거래가 찾는 법이랑 조회 사이트는 프로필 링크에서 👆\n\n#전세가율 #전세계약 #전세보증보험 #빌라전세 #전세사기예방 #부동산꿀팁 #생활꿀팁 #이사준비",
+  "posted_id": "18005524497034397",
+  "posted_at": "2026-12-15T01:57:34.503706+00:00",
+  "image_urls": [
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/5a388c1b5fa53f19bdf1c8335f35670a90846b1f/cards/jeonse-ratio-how-to-check/1.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/5a388c1b5fa53f19bdf1c8335f35670a90846b1f/cards/jeonse-ratio-how-to-check/2.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/5a388c1b5fa53f19bdf1c8335f35670a90846b1f/cards/jeonse-ratio-how-to-check/3.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/5a388c1b5fa53f19bdf1c8335f35670a90846b1f/cards/jeonse-ratio-how-to-check/4.jpg",
+    "https://raw.githubusercontent.com/powsa90-droid/sns-autopost/5a388c1b5fa53f19bdf1c8335f35670a90846b1f/cards/jeonse-ratio-how-to-check/5.jpg"
+  ]
 }
